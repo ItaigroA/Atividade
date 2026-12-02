@@ -66,7 +66,7 @@ function reiniciarJogo() {
 }
 let desafio = "Hora do desafio";
 
-
+let Atividade = "TESTE DE ATIVIDADE";
 
 
 
